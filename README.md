@@ -211,16 +211,16 @@ public static MonsterBase CreateMonster(MonsterID monsterID)
 ## Screenshots
 
 ### Title Screen
-![Title Screen](screenshots/TitleScreen.png)
+![Title Screen](MonsterSim/screenshots/TitleScreen.png)
 
 ### Monster Selection
-![Monster Selection](screenshots/MonsterSelection.png)
+![Monster Selection](MonsterSim/screenshots/MonsterSelection.png)
 
 ### Battle Screen
-![Battle Screen](screenshots/BattleScreen.png)
+![Battle Screen](MonsterSim/screenshots/BattleScreen.png)
 
 ### End Screen
-![End Screen](screenshots/EndScreen.png)
+![End Screen](MonsterSim/screenshots/EndScreen.png)
 
 ---
 
